@@ -1,39 +1,45 @@
 public class Tapsirig13 {
     public static void main(String[] args) {
-        int yas1 = 34;
-        double gelir1 = 1500;
-        double mebleg1 = 10000;
-        boolean tarix1 = true;
+      /*  String metn = " Java proqramlaşdırma dili çox güclüdür! "
 
-        boolean uygun1 = (yas1 >= 21 && yas1 <= 65)
-                && (gelir1 > 800)
-                && (mebleg1 >= 300 && mebleg1 <= 50000)
-                && tarix1;
+        Yalnız String metodları ilə aşağıdakıları tapıb çap edin:
 
-        System.out.println("Müştəri 1 kreditə uyğundur? " + uygun1);
+        Trim-dən əvvəl və sonra uzunluq — fərqi nədir?
+        "Java" sözü varmı? Böyük hərflə yazanda da varmı?
+                "proqramlaşdırma" sözünü "programming" ilə əvəz edin
+        İlk 4 hərf nədir? (substring ilə)
+        "!" işarəsi varmı?
+        Bütün mətn kiçik hərflə, trim edilmiş şəkildə çap edin*/
+        String metn = " Java proqramlaşdırma dili çox güclüdür! ";
+        int trimdenEvvel = metn.length();
+        int trimdenSonra = metn.trim().length();
+        int ferq = trimdenEvvel - trimdenSonra;
 
-        int yas2 = 19;
-        double gelir2 = 950;
-        double mebleg2 = 3000;
-        boolean tarix2 = true;
+        boolean javaVarmi = metn.contains("Java");
+        boolean boyukHerfleJavaVarmi = metn.toUpperCase().contains("JAVA");
 
-        boolean uygun2 = (yas2 >= 21 && yas2 <= 65)
-                && (gelir2 > 800)
-                && (mebleg2 >= 300 && mebleg2 <= 50000)
-                && tarix2;
+        String evezEdilmisMetn = metn.replace("proqramlaşdırma", "programming");
 
-        System.out.println("Müştəri 2 kreditə uyğundur? " + uygun2);
+        String ilk4Herf = metn.trim().substring(0, 4);
 
-        int yas3 = 45;
-        double gelir3 = 750;
-        double mebleg3 = 7000;
-        boolean tarix3 = false;
+        boolean nidaVarmi = metn.contains("!");
 
-        boolean uygun3 = (yas3 >= 21 && yas3 <= 65)
-                && (gelir3 > 800)
-                && (mebleg3 >= 300 && mebleg3 <= 50000)
-                && tarix3;
+        String kicikVeTrim = metn.trim().toLowerCase();
 
-        System.out.println("Müştəri 3 kreditə uyğundur? " + uygun3);
+        System.out.println("Trimdən əvvəl uzunluq: " + trimdenEvvel);
+        System.out.println("Trimdən sonra uzunluq: " + trimdenSonra);
+        System.out.println("Fərq: " + ferq);
+
+        System.out.println("Java sözü var mı: " + javaVarmi);
+        System.out.println("Böyük hərflə yazanda JAVA var mı: " + boyukHerfleJavaVarmi);
+
+        System.out.println("Əvəz edilmiş mətn: " + evezEdilmisMetn);
+
+        System.out.println("İlk 4 hərf: " + ilk4Herf);
+
+        System.out.println("! işarəsi var mı: " + nidaVarmi);
+
+        System.out.println("Kiçik hərflə və trim edilmiş: " + kicikVeTrim);
+
     }
 }

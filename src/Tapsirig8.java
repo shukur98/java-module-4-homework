@@ -1,29 +1,31 @@
 public class Tapsirig8 {
     public static void main(String[] args) {
-        int celsius1 = 0;
-        double fahrenheit1Yanlis = celsius1 * 9 / 5 + 32;
-        double fahrenheit1Duzgun = celsius1 * 9.0 / 5 + 32;
+        int yas = 25;
+        double gelir = 1200.0;
+        boolean tarix = true;
 
-        System.out.println("0°C yanlış int hesabı: " + fahrenheit1Yanlis);
-        System.out.println("0°C düzgün double hesabı: " + fahrenheit1Duzgun);
+        // Kredit şərti:
+        // yaş 21-65 arası olmalıdır
+        // gəlir 800-dən çox olmalıdır
+        // tarix true olmalıdır
 
-        int celsius2 = 100;
-        double fahrenheit2Yanlis = celsius2 * 9 / 5 + 32;
-        double fahrenheit2Duzgun = celsius2 * 9.0 / 5 + 32;
+        boolean yasUygun = yas >= 21 && yas <= 65;
+        // Əvvəl səhv idi: yas > 21
+        // Çünki yas > 21 yazanda 21 yaşlı müştəri uyğun sayılmır.
+        // Amma şərtdə 21 yaş daxil olmalıdır.
 
-        System.out.println("100°C yanlış int hesabı: " + fahrenheit2Yanlis);
-        System.out.println("100°C düzgün double hesabı: " + fahrenheit2Duzgun);
+        boolean gelirUygun = gelir > 800;
+        // Bu düzdür.
+        // Çünki gəlir 800-dən çox olmalıdır.
 
-        int celsius3 = 37;
-        double fahrenheit3Yanlis = celsius3 * 9 / 5 + 32;
-        double fahrenheit3Duzgun = celsius3 * 9.0 / 5 + 32;
+        boolean uygun = yasUygun && gelirUygun && tarix;
+        // Əvvəl səhv idi: yasUygun || gelirUygun || tarix
+        // Çünki || yazanda bir şərt doğru olsa kifayət edir.
+        // Amma kredit üçün yaş da, gəlir də, tarix də uyğun olmalıdır.
+        // Ona görə && istifadə olunur.
 
-        System.out.println("37°C yanlış int hesabı: " + fahrenheit3Yanlis);
-        System.out.println("37°C düzgün double hesabı: " + fahrenheit3Duzgun);
-
-        // İzah:
-        // 9 / 5 = 1, çünki hər ikisi int-dir.
-        // 9.0 / 5 = 1.8, çünki 9.0 double-dır.
-        // Ən yaxşı yazılış: celsius * 9.0 / 5 + 32
+        System.out.println("Yaş uyğun: " + yasUygun);
+        System.out.println("Gəlir uyğun: " + gelirUygun);
+        System.out.println("Kredit: " + uygun);
     }
 }

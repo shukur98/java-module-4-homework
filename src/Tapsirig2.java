@@ -1,23 +1,17 @@
 public class Tapsirig2 {
     public static void main(String[] args) {
-        int bal = 1000;
+        int x = 36, y = 6;
 
-        System.out.println("Başlanğıc: " + bal);
-
-        bal = bal + 500;
-        System.out.println("500 əlavə: " + bal);
-
-        bal -= 200;
-        System.out.println("200 çıxdı: " + bal);
-
-        bal *= 2;
-        System.out.println("2 vuruldu: " + bal);
-
-        bal /= 4;
-        System.out.println("4-ə bölündü: " + bal);
+        System.out.println(x + y);   // → 42
+        System.out.println(x - y);   // → 30
+        System.out.println(x * y);   // → 216
+        System.out.println(x / y);   // → 6
+        System.out.println(x % y);   // → 0
     }
 }
 
 
 
 
+//Hər ___ yerinə yalnız bir operator gəlir (+, -, *, /, %). Çıxışa baxıb tapın, sonra proqramla yoxlayın.//
+//Axırıncı sətir: 36 % 6 = 0 çünki 36 tam olaraq 6-ya bölünür. Qalıq sıfırdır.//

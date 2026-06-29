@@ -1,31 +1,32 @@
 public class Tapsirig9 {
     public static void main(String[] args) {
-        int sayi = 583;
+        String kod = "  abb-2024  ";
 
-        int yuzler = sayi / 100;
-        int onlar = (sayi % 100) / 10;
-        int birler = sayi % 10;
-        int cem = yuzler + onlar + birler;
+        System.out.println(kod.length());                    // ? — gözlənilən: 8
+        // Əsl nəticə: 12
+        // Çünki əvvəl və sondakı boşluqlar da uzunluğa daxildir.
+        // "abb-2024" özü 8 simvoldur, amma 2 boşluq əvvəl + 2 boşluq sonra = 12.
 
-        System.out.println("Ədəd: " + sayi);
-        System.out.println("Yüzlər: " + yuzler);
-        System.out.println("Onlar: " + onlar);
-        System.out.println("Birlər: " + birler);
-        System.out.println("Rəqəmlərin cəmi: " + cem);
 
-        System.out.println("----------------");
+        System.out.println(kod.contains("ABB"));              // ? — gözlənilən: true
+        // Əsl nəticə: false
+        // Çünki contains() böyük-kiçik hərfə həssasdır.
+        // kod içində "abb" var, amma biz "ABB" axtarırıq.
 
-        sayi = 907;
 
-        yuzler = sayi / 100;
-        onlar = (sayi % 100) / 10;
-        birler = sayi % 10;
-        cem = yuzler + onlar + birler;
+        System.out.println(kod.trim() == "abb-2024");         // ? — gözlənilən: true
 
-        System.out.println("Ədəd: " + sayi);
-        System.out.println("Yüzlər: " + yuzler);
-        System.out.println("Onlar: " + onlar);
-        System.out.println("Birlər: " + birler);
-        System.out.println("Rəqəmlərin cəmi: " + cem);
+        // bunu ozumde basa dusmedim )) eslinde sualim var -
+        // sual: == mətnin özünü yox, obyektin yaddaş yerini müqayisə edir. -  == ne ucun?
+        // sual: String üçün .equals() istifadə olunmalıdır. - basqa variant ne ucun olmaz.
+
+
+        System.out.println(kod.toUpperCase().contains("ABB")); // ? — gözlənilən: true
+
+        // Əsl nəticə: true
+        // Çünki kod əvvəl böyük hərfə çevrilir: "  ABB-2024  "
+        // Sonra içində "ABB" olub-olmadığı yoxlanır.
+
+
     }
 }

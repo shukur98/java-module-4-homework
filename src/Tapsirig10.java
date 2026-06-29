@@ -1,24 +1,19 @@
 public class Tapsirig10 {
     public static void main(String[] args) {
-        int umumiDeqiqe = 145;
+       /* int    meblег = 5000;
+        int    faiz   = 15;
+        double faizMeblegi = meblег * faiz / 100;
 
-        int saat = umumiDeqiqe / 60;
-        int qalanDeqiqe = umumiDeqiqe % 60;
+        System.out.println("Faiz məbləği: " + faizMeblegi); */
+// Gözlənilən: 750.0   Əsl çıxış: ???
 
-        System.out.println(umumiDeqiqe + " dəqiqə = " + saat + " saat " + qalanDeqiqe + " dəqiqə");
 
-        umumiDeqiqe = 90;
+       double mebler = 5000;
+        double faiz = 15;
+        double faizMeblegi = mebler * faiz /100;
+        System.out.println("Faiz məbləği: " + faizMeblegi);
 
-        saat = umumiDeqiqe / 60;
-        qalanDeqiqe = umumiDeqiqe % 60;
 
-        System.out.println(umumiDeqiqe + " dəqiqə = " + saat + " saat " + qalanDeqiqe + " dəqiqə");
-
-        umumiDeqiqe = 200;
-
-        saat = umumiDeqiqe / 60;
-        qalanDeqiqe = umumiDeqiqe % 60;
-
-        System.out.println(umumiDeqiqe + " dəqiqə = " + saat + " saat " + qalanDeqiqe + " dəqiqə");
+        // eslinde her ikisinde 750.0 cixdi)))))))
     }
 }

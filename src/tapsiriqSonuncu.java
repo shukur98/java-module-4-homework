@@ -1,58 +1,46 @@
 public class tapsiriqSonuncu {
     public static void main(String[] args) {
-        String musteriAdi = "Shukur Huseynov";
+        // Sabitlər
+        final int MIN_YAS = 18;
+        final int MIN_PAROL_UZUNLUGU = 8;
+        final double MIN_GELIR = 500.0;
+
+        // İstifadəçi məlumatları
+        String ad = "shukur";
         int yas = 27;
-        double aylikGelir = 2500.0;
+        double gelir = 750.0;
+        String parol = "bank12345";
+        String email = "shukur@mail.com";
 
-        double kreditMeblegi = 10000.0;
-        int kreditMuddetiAy = 12;
-        double illikFaiz = 15.0;
+        // Yoxlamalar
+        boolean adBosDeyil = ad.length() > 0;
+        boolean yasUyğundur = yas >= MIN_YAS;
+        boolean gelirUyğundur = gelir > MIN_GELIR;
+        boolean parolUyğundur = parol.length() >= MIN_PAROL_UZUNLUGU;
+        boolean emailUyğundur = email.contains("@");
 
-        boolean kreditTarixiYaxsidir = true;
+        // Bütün şərtlər true olmalıdır
+        boolean qeydiyyatUgurludur = adBosDeyil
+                && yasUyğundur
+                && gelirUyğundur
+                && parolUyğundur
+                && emailUyğundur;
 
-        double umumiFaiz = kreditMeblegi * (illikFaiz / 100);
-        double umumiOdenis = kreditMeblegi + umumiFaiz;
-        double aylikOdenis = umumiOdenis / kreditMuddetiAy;
-        double gelirNisbeti = (aylikOdenis / aylikGelir) * 100;
+        // Adın baş hərfini böyük göstərmək
+        String formatliAd = ad.substring(0, 1).toUpperCase() + ad.substring(1);
 
-        boolean yasSerti = yas >= 21 && yas <= 65;
-        boolean gelirSerti = aylikGelir > 800;
-        boolean meblegSerti = kreditMeblegi >= 300 && kreditMeblegi <= 50000;
-        boolean gelirNisbetiSerti = gelirNisbeti < 40;
+        // Çap
+        System.out.println("Bank Mobil Tətbiq Qeydiyyat Yoxlaması");
+        System.out.println("İstifadəçi adı: " + formatliAd);
+        System.out.println("Ad boş deyil: " + adBosDeyil);
+        System.out.println("Yaş uyğundur: " + yasUyğundur);
+        System.out.println("Gəlir uyğundur: " + gelirUyğundur);
+        System.out.println("Parol uzunluğu uyğundur: " + parolUyğundur);
+        System.out.println("Email uyğundur: " + emailUyğundur);
+        System.out.println("Qeydiyyat uğurludur? " + qeydiyyatUgurludur);
 
-        boolean kreditTesdiqlenir = yasSerti
-                && gelirSerti
-                && meblegSerti
-                && gelirNisbetiSerti
-                && kreditTarixiYaxsidir;
-
-        System.out.println("===== MÜŞTƏRİ KREDİT HESABATI =====");
-
-        System.out.println("Müştəri adı:          " + musteriAdi);
-        System.out.println("Yaş:                  " + yas);
-        System.out.println("Aylıq gəlir:          " + aylikGelir + " AZN");
-        System.out.println("Kredit məbləği:       " + kreditMeblegi + " AZN");
-        System.out.println("Kredit müddəti:       " + kreditMuddetiAy + " ay");
-        System.out.println("İllik faiz:           " + illikFaiz + " %");
-        System.out.println("Kredit tarixi yaxşı?: " + kreditTarixiYaxsidir);
-
-        System.out.println("-----------------------------------");
-
-        System.out.println("Ümumi faiz:           " + umumiFaiz + " AZN");
-        System.out.println("Ümumi ödəniş:         " + umumiOdenis + " AZN");
-        System.out.println("Aylıq ödəniş:         " + aylikOdenis + " AZN");
-        System.out.println("Gəlirə nisbət:        " + gelirNisbeti + " %");
-
-        System.out.println("-----------------------------------");
-
-        System.out.println("Yaş şərti ödənilir?:              " + yasSerti);
-        System.out.println("Gəlir şərti ödənilir?:            " + gelirSerti);
-        System.out.println("Məbləğ şərti ödənilir?:           " + meblegSerti);
-        System.out.println("Gəlirə nisbət 40%-dən azdır?:     " + gelirNisbetiSerti);
-        System.out.println("Kredit tarixi uyğundur?:          " + kreditTarixiYaxsidir);
-
-        System.out.println("-----------------------------------");
-
-        System.out.println("Kredit təsdiqlənir?: " + kreditTesdiqlenir);
+        // Sabit dəyişdirilə bilməz - test
+        // MIN_YAS = 21;
+        // Bu sətri açsan, error verəcək. Çünki final dəyişən dəyişdirilə bilməz.
     }
 }

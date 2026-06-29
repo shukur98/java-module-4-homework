@@ -1,16 +1,19 @@
 public class Tapsirig4 {
     public static void main(String[] args) {
-        int yas = 25; // Xəta 1: Java-da int kiçik hərflə yazılır, Int səhvdir.
+      /* int a = 15, b = 40 dəyişənləri verilib. Üçüncü bir müvəqqəti dəyişən (temp) istifadə edərək a və b-nin dəyərini bir-biri ilə dəyişin.
 
-        String sehir = "Baku"; // Xəta 2: String dəyəri mütləq ikiqat dırnaq içində olmalıdır.
+        Proqram bu çıxışı verməlidir:
+        Əvvəl: a=15, b=40 Sonra: a=40, b=15
+        Addımlar: temp = a → a = b → b = temp. Hər addımda nə baş verdiyini şərh kimi yazın. */
+        int a = 15, b = 40;
 
-        double kreditMeblegi = 5000; // Xəta 3: Variable adında boşluq olmaz. camelCase istifadə etdik.
+        System.out.println("Əvvəl: a=" + a + ", b=" + b + " ");
 
-        boolean aktiv = true; // Xəta 4: boolean dəyərləri true/false kiçik hərflə yazılır.
+        int temp = a;   // temp = 15 oldu
+        a = b;          // a = 40 oldu
+        b = temp;       // b = 15 oldu
 
-        final int LIMIT = 100;
-        // LIMIT = 200; // Xəta 5: final dəyişənin dəyərini dəyişmək olmaz.
-
-        System.out.println(yas); // Xəta 6: Sətir nöqtə ilə yox, ; ilə bitməlidir.
+        System.out.println("Sonra: a=" + a + ", b=" + b);
     }
 }
+// soutda bu stringler adami birteher edir.//

@@ -1,19 +1,21 @@
 public class Tapsirig3 {
     public static void main(String[] args) {
-        final int MIN_KREDIT_MEBLEGI = 300;
-        final int MAX_KREDIT_MEBLEGI = 500000;
-        final double ILLIK_STANDART_FAIZ = 10.9;
-        final String BANK_QISA_ADI = "ABB";
-        final int MAX_KREDIT_MUDDETI_AY = 60;
+        //Hər println sətri nə çap edər? Proqramı çalışdırmadan əvvəl hər cavabı yanına yazın. Sonra IntelliJ-də yoxlayın və səhvlərinizi işarələyin.
+        int     a = 8,  b = 3;
+        boolean p = true, q = false;
+        String  s = "QA";
 
-        System.out.println("Min kredit məbləği:     " + MIN_KREDIT_MEBLEGI + " AZN");
-        System.out.println("Max kredit məbləği:     " + MAX_KREDIT_MEBLEGI + " AZN");
-        System.out.println("İllik standart faiz:    " + ILLIK_STANDART_FAIZ + " %");
-        System.out.println("Bankın qısa adı:        " + BANK_QISA_ADI);
-        System.out.println("Max kredit müddəti:     " + MAX_KREDIT_MUDDETI_AY + " ay");
-
-        // Aşağıdakı sətri açsan, IntelliJ xəta verəcək:
-         // MIN_KREDIT_MEBLEGI = 500; // yoxlanildi ve xeta verdi....
+        System.out.println(a + b);           // 11
+        System.out.println(a - b * 2);      // 2
+        System.out.println(a / b);           // 2
+        System.out.println(a % b);           // 2
+        System.out.println(p && q);          // false
+        System.out.println(p || q);          // true
+        System.out.println(!p && !q);        // false
+        System.out.println(a > 5 || b > 5);  // false
+        System.out.println(s + a + b);       // "QA11" burda sehv etdim. ama sonra anladim, cunki basdan baslayaraq gorur, yeni s=QA dise artiq onda string olur sonra + ne olurs string olaraq levae olunur.
+        System.out.println(a + b + s);       // "11QA"
     }
 }
 
+//Son 2 sətir — fərq varmı? s + a + b ilə a + b + s eyni çıxışı verirmi? Cavabınızı şərh kimi yazın.//
