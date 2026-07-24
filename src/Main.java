@@ -1,6 +1,15 @@
-
 public class Main {
+
   public static void main(String[] args) {
-    System.out.println("Java dərsinə başladım!");
+
+    Test[] testler = {
+            new UITest(),
+            new APITest(),
+            new DBTest()
+    };
+
+    for (Test test : testler) {
+      test.icraEt();
+    }
   }
 }
